@@ -1,0 +1,223 @@
+/* 🌈 Dashboard Layout */
+.dashboard {
+  background: linear-gradient(135deg, #e3f2fd, #e8f5e9);
+  min-height: 100vh;
+  padding: 50px 80px;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* Header */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.dashboard-header h1 {
+  font-size: 32px;
+  font-weight: 600;
+  color: #222;
+}
+
+.header-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Dropdown */
+.dropdown {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.dropdown:hover {
+  border-color: #007bff;
+  background: #f0f8ff;
+}
+
+
+
+/* Stats Cards */
+.dashboard-stats {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  width: 220px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.card.income p {
+  color: #28a745;
+}
+
+.card.expense p {
+  color: #dc3545;
+}
+
+.card.balance p {
+  color: #007bff;
+}
+
+/* Chart Section */
+.chart-section {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.chart-section h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* 🧑‍💼 Profile Modal */
+
+
+/* Profile Button */
+.pro{
+  margin-left: 70px;
+  height: 40px;
+  width: 40px;
+  /* border: 2px solid black; */
+  background-color: rgba(0, 123, 255, 0.1);
+  border-radius: 50%;
+}
+.profile-btn {
+  padding: 2px 4px;
+  font-size: 33px;
+  color: black;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.profile-btn:hover {
+  /* transform: scale(1.1);
+  background-color: rgba(0, 123, 255, 0.1); */
+}
+.profile-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.profile-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.profile-card h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.profile-card label {
+  font-weight: 500;
+}
+
+.profile-card input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-top: 4px;
+}
+
+/* Modal Buttons */
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.save-btn {
+  background: #28a745;
+  color: white;
+  font-size: 18px;
+  font-weight: 800;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.save-btn:hover {
+  background: #218838;
+}
+
+.cancel-btn {
+  background: #dc3545;
+  color: white;
+  font-size: 18px;
+  font-weight: 800;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.cancel-btn:hover {
+  background: #c82333;
+}
+
+
+.add-btn{
+  padding: 8px 10px;
+  /* font-size: 22px; */
+  font-weight: 800;
+  background: linear-gradient(135deg, #0056b3, #0096c7);
+  color: white;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}

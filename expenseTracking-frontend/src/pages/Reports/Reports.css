@@ -1,0 +1,141 @@
+.reports-page {
+  background-color: #f8f9fb;
+  padding: 40px 20px;
+  min-height: 100vh;
+  text-align: center;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Title */
+.reports-title {
+  font-size: 32px;
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+.reports-subtitle {
+  color: #6c757d;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+/* Dashboard cards */
+.dashboard-stats {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  padding: 25px 30px;
+  width: 180px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.card p {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.card.income p {
+  color: #28a745;
+}
+
+.card.expense p {
+  color: #dc3545;
+}
+
+.card.balance p {
+  color: #007bff;
+}
+
+/* Report Type */
+.report-type {
+  margin-bottom: 25px;
+}
+
+.report-type label {
+  font-weight: bold;
+  margin-right: 10px;
+  color: #333;
+}
+
+.report-type select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* Chart Container */
+.chart-container {
+  background-color: white;
+  width: 90%;
+  margin: 0 auto;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow-x: auto;
+}
+
+/* Table Styling */
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  font-size: 15px;
+}
+
+.report-table th,
+.report-table td {
+  border: 1px solid #eaeaea;
+  padding: 12px 10px;
+}
+
+.report-table th {
+  background-color: #007bff;
+  color: white;
+}
+
+.report-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Download Buttons */
+.download-buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.download-buttons button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.download-buttons button:hover {
+  background-color: #0056b3;
+}

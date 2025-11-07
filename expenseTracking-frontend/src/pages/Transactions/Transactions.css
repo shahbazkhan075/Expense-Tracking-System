@@ -1,0 +1,258 @@
+/* General Page Styling */
+.transactions-page {
+  font-family: "Poppins", sans-serif;
+  background: #f6f8fb;
+  min-height: 100vh;
+  padding: 40px 80px;
+  color: #333;
+}
+
+.trans-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.trans-subtitle {
+  text-align: center;
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* Add Transaction Form */
+.add-transaction {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  background: #fff;
+  padding: 20px 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.add-transaction select,
+.add-transaction input {
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 0.95rem;
+  width: 180px;
+  transition: 0.3s;
+}
+
+.add-transaction select:focus,
+.add-transaction input:focus {
+  border-color: #2980b9;
+}
+
+.add-transaction button {
+  padding: 10px 20px;
+  background: #2980b9;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+.add-transaction button:hover {
+  background: #1e6fa3;
+}
+
+/* Filter Bar */
+.transaction-filters{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+.transaction-filters select,
+.transaction-filters input {
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  background: #f9fafb;
+  outline: none;
+  transition: all 0.3s ease;
+}
+.transaction-filters select:focus,
+.transaction-filters input:focus {
+  border-color: #2563eb;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.transaction-filters .search {
+  padding: 7px 8px;
+  display: flex;
+  align-items: center;
+  background: gray;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 25px;
+  font-weight: 700;
+  border-radius:20px;
+  transition: all 0.3s ease;
+}
+.transaction-filters .search:hover{
+  opacity: .8;
+}
+/* Transactions Table */
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.transactions-table th {
+  background: #2980b9;
+  color: white;
+  padding: 12px 10px;
+  text-align: center;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.transactions-table td {
+  padding: 12px 10px;
+  text-align: center;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #eee;
+}
+
+.transactions-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.transactions-table tr:hover {
+  background: #eef5ff;
+}
+
+.transactions-table td button {
+  margin: 0 5px;
+  padding: 7px 12px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-size: 0.9rem;
+}
+
+/* Button Styles */
+.transactions-table td button:first-child {
+  background: #27ae60;
+  color: white;
+}
+
+.transactions-table td button:first-child:hover {
+  background: #1f8c4c;
+}
+
+.transactions-table td .delete {
+  background: #e74c3c;
+  color: white;
+}
+
+.transactions-table td .delete:hover {
+  background: #c0392b;
+}
+
+/* Type Colors */
+.income {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.expense {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .transactions-page {
+    padding: 20px;
+  }
+
+  .add-transaction {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .add-transaction input,
+  .add-transaction select {
+    width: 90%;
+  }
+
+  .transactions-table {
+    font-size: 0.85rem;
+  }
+
+  .filter-bar input {
+    width: 100%;
+  }
+}
+
+
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 50px 0;
+  flex-wrap: wrap;
+}
+
+.pagination button {
+  background: white;
+  color: #333;
+  border: 1px solid #ddd;
+  padding: 8px 14px;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pagination button:hover:not(.active):not(:disabled) {
+  background: #297fb9d0;
+  color: #fff;
+  border-color: #297fb9d0;
+}
+
+.pagination button.active {
+  background-color: #297fb9d0;
+  color: #fff;
+  font-weight: 600;
+  border-color: #297fb9d0;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination .dots {
+  padding: 6px 10px;
+  font-weight: 600;
+  color: #888;
+}

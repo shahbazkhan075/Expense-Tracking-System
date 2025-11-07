@@ -1,0 +1,168 @@
+/* RESET */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f6f8fb;
+}
+
+/* NAVBAR WRAPPER */
+.navbar {
+  /* width: 100%; */
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* FADE-IN ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* LOGO */
+
+.logo{
+  /* margin-top: -25px; */
+}
+.logo .he {
+  margin: 0;
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: rgba(0, 0, 0, 0.604);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.logo .he:hover {
+  transform: scale(1.05);
+}
+
+.logo span {
+  color: #1a73e8;
+}
+
+/* NAV LINKS */
+.links ul {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.links ul li {
+  position: relative;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.links ul li a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+/* Underline Animation */
+.links ul li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background-color: #1a73e8;
+  transition: width 0.3s ease;
+}
+
+.links ul li:hover a {
+  color: #1a73e8;
+}
+
+.links ul li:hover::after {
+  width: 100%;
+}
+
+/* BUTTONS AREA */
+.btns {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* LOGIN BUTTON */
+.btns .login {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #1a73e8, #0f5dc3);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(26, 115, 232, 0.3);
+}
+
+.btns .login:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(26, 115, 232, 0.4);
+}
+
+.btns .login a {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* REGISTER LINK */
+.register {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.register a {
+  color: #1a73e8;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.register a:hover {
+  border-bottom: 2px solid #1a73e8;
+  color: #0d47a1;
+}
+
+
+
+/* ACTIVE LINK STYLING */
+.links ul li.active a {
+  color: #1a73e8;
+  font-weight: 700;
+}
+
+.links ul li.active::after {
+  width: 100%;
+  background-color: #1a73e8;
+}

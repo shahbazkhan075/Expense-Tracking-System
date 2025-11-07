@@ -1,0 +1,63 @@
+/* Add Transaction Form */
+.add-transaction {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  background: #fff;
+  padding: 20px 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.add-transaction select,
+.add-transaction input {
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 0.95rem;
+  width: 180px;
+  transition: 0.3s;
+}
+
+.add-transaction select:focus,
+.add-transaction input:focus {
+  border-color: #2980b9;
+}
+
+.add-transaction button {
+  padding: 10px 20px;
+  background: #2980b9;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+.add-transaction button:hover {
+  background: #1e6fa3;
+}
+
+/* Filter Bar */
+.filter-bar {
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+.filter-bar input {
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  width: 220px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.filter-bar input:focus {
+  border-color: #27ae60;
+}
